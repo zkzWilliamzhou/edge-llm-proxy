@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/edge-llm-proxy",
+  "name": "@zkz-william/edge-llm-proxy",
   "version": "0.1.0",
   "description": "Zero-config LLM proxy optimized for edge runtimes (Cloudflare Workers, Deno Deploy, Vercel Edge) with automatic caching, rate limiting, token management, and runtime-agnostic API",
   "main": "dist/index.js",
