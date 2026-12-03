@@ -1,11 +1,13 @@
 # edge-llm-proxy
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Installation
 
 ```bash
-npm install -g edge-llm-proxy
+npm install -g github:zkzWilliamzhou/edge-llm-proxy
 ```
 
 ## Usage
